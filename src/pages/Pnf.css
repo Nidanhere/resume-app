@@ -1,0 +1,19 @@
+#div1{
+    display: flex;
+    height: 89vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 10%; */
+}
+#h1{
+    font-size: 50px;
+    
+}
+#error{
+    font-size: 100px;
+    color: rgb(153, 21, 21)
+}
+#sub{
+    font-size: 30px;
+}
